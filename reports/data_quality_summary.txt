@@ -1,0 +1,25 @@
+MUTUAL FUND ANALYTICS
+DATA QUALITY SUMMARY
+
+Total CSV files: 10
+
+Checks performed:
+1. Dataset shape
+2. Data types
+3. First 5 records
+4. Missing values
+5. Duplicate records
+
+Duplicate records: 0
+
+Status: Data ingestion completed.
+
+AMFI CODE VALIDATION
+
+Total Fund Codes: 40
+Total NAV Codes: 40
+Missing AMFI Codes: 0
+
+Validation Status: SUCCESS
+
+All 40 Fund Master AMFI codes were found in NAV History.
